@@ -1,0 +1,132 @@
+# Keywords: _youtube_converter.py
+
+**File:** `packages/markitdown/src/markitdown/converters/_youtube_converter.py`
+**Total Keywords:** 644
+
+## Keyword Index
+
+
+### Class
+
+- **YouTubeConverter**
+
+### Identifier
+
+- **Any**
+- **Attempt**
+- **BeautifulSoup**
+- **Description**
+- **Dict**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **Error**
+- **Exception**
+- **False**
+- **Fix**
+- **Get**
+- **Handle**
+- **Keywords**
+- **List**
+- **Make**
+- **Metadata**
+- **ModuleNotFoundError**
+- **None**
+- **Not**
+- **Only**
+- **Operation**
+- **Optional**
+- **Options**
+- **Parse**
+- **Patch**
+- **Read**
+- **Recursively**
+- **Retries**
+- **Retry**
+- **Runtime**
+- **Skip**
+- **Start**
+- **StreamInfo**
+- **Suppress**
+- **SyntaxWarning**
+- **Tag**
+- **Transcript**
+- **Translate**
+- **True**
+- **Try**
+- **Union**
+- **Video**
+- **Views**
+- **Wait**
+- **YouTube**
+- **YouTubeConverter**
+- **YouTubeTranscriptApi**
+- **_base_converter**
+- **_get**
+- **_retry_operation**
+- **_stream_info**
+- **accepts**
+- **add**
+- **after**
+- **all**
+- **and**
+- **append**
+- **application**
+- **assert**
+- **attempt**
+- **attempts**
+- **attrdesc**
+- **attrs**
+- **available**
+- **before**
+- **between**
+- **bool**
+- **break**
+- **bs4**
+- **catch_warnings**
+- **category**
+- **charset**
+- **class**
+- **com**
+- **content**
+- **continue**
+- **convert**
+- **converter**
+- **data**
+- **dealing**
+- **def**
+- **default**
+- **delay**
+- **description**
+- **dict**
+- **dictionary**
+- **duration**
+- **elif**
+- **elm**
+- **else**
+- **empty**
+- **encoding**
+- **except**
+- **exception**
+- **extension**
+- **extracting**
+- **fail**
+- **failed**
+- **fails**
+
+### Import
+
+- **Any**
+- **BinaryIO**
+- **Dict**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **List**
+- **StreamInfo**
+- **Union**
+- **bs4**
+- **json**
+- **parse_qs**
+- **re**
+- **time**
+- **unquote**
+- **urlparse**

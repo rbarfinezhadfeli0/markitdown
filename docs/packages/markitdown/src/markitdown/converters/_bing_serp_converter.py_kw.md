@@ -1,0 +1,129 @@
+# Keywords: _bing_serp_converter.py
+
+**File:** `packages/markitdown/src/markitdown/converters/_bing_serp_converter.py`
+**Total Keywords:** 313
+
+## Keyword Index
+
+
+### Class
+
+- **BingSerpConverter**
+
+### Identifier
+
+- **Any**
+- **BeautifulSoup**
+- **Bing**
+- **BingSerpConverter**
+- **Clean**
+- **Convert**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **Error**
+- **False**
+- **Handle**
+- **Make**
+- **None**
+- **Not**
+- **Options**
+- **Parse**
+- **Python**
+- **Rewrite**
+- **StreamInfo**
+- **The**
+- **True**
+- **UnicodeDecodeError**
+- **_base_converter**
+- **_markdownify**
+- **_stream_info**
+- **about**
+- **accepts**
+- **algorithmic**
+- **altchars**
+- **and**
+- **appears**
+- **append**
+- **application**
+- **assert**
+- **b64decode**
+- **b_algo**
+- **base64**
+- **better**
+- **binascii**
+- **bing**
+- **bool**
+- **bs4**
+- **but**
+- **care**
+- **charset**
+- **class**
+- **class_**
+- **com**
+- **contained**
+- **content**
+- **continue**
+- **convert**
+- **convert_soup**
+- **converter**
+- **dealing**
+- **decode**
+- **def**
+- **destination**
+- **doesn**
+- **else**
+- **encoded**
+- **encoding**
+- **except**
+- **extension**
+- **extra**
+- **extract**
+- **file_stream**
+- **find_all**
+- **following**
+- **for**
+- **formatting**
+- **found**
+- **from**
+- **from_encoding**
+- **get**
+- **hasattr**
+- **href**
+- **htm**
+- **html**
+- **https**
+- **import**
+- **join**
+- **kwargs**
+- **len**
+- **line**
+- **lines**
+- **list**
+- **lower**
+- **markdown**
+- **md_result**
+- **mimetype**
+- **not**
+- **only**
+- **organic**
+- **padding**
+- **pages**
+- **parameter**
+- **parameters**
+- **parse**
+- **parse_qs**
+
+### Import
+
+- **Any**
+- **BeautifulSoup**
+- **BinaryIO**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **StreamInfo**
+- **_CustomMarkdownify**
+- **base64**
+- **binascii**
+- **parse_qs**
+- **re**
+- **urlparse**

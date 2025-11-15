@@ -1,0 +1,130 @@
+# Keywords: test_module_vectors.py
+
+**File:** `packages/markitdown/tests/test_module_vectors.py`
+**Total Keywords:** 631
+
+## Keyword Index
+
+
+### Function
+
+- **test_convert_data_uri**
+- **test_convert_file_uri**
+- **test_convert_http_uri**
+- **test_convert_keep_data_uris**
+- **test_convert_local**
+- **test_convert_stream_keep_data_uris**
+- **test_convert_stream_with_hints**
+- **test_convert_stream_without_hints**
+- **test_guess_stream_info**
+
+### Identifier
+
+- **All**
+- **Data**
+- **Don**
+- **Ensure**
+- **False**
+- **For**
+- **General**
+- **MarkItDown**
+- **Mock**
+- **Path**
+- **Running**
+- **Runs**
+- **StreamInfo**
+- **Test**
+- **True**
+- **__file__**
+- **__main__**
+- **__name__**
+- **_get_stream_info_guesses**
+- **_test_vectors**
+- **ability**
+- **as_uri**
+- **assert**
+- **b64encode**
+- **base64**
+- **base_guess**
+- **basename**
+- **bin**
+- **can**
+- **case**
+- **charset**
+- **com**
+- **command**
+- **conversion**
+- **convert**
+- **data**
+- **data_uri**
+- **decode**
+- **def**
+- **dirname**
+- **don**
+- **else**
+- **enabled**
+- **end**
+- **env**
+- **environ**
+- **exact**
+- **exceptions**
+- **expected_extension**
+- **extension**
+- **external**
+- **file**
+- **filename**
+- **for**
+- **found**
+- **from**
+- **full**
+- **functionality**
+- **get**
+- **githubusercontent**
+- **guarantee**
+- **guess**
+- **guesses**
+- **heads**
+- **here**
+- **hit**
+- **https**
+- **import**
+- **info**
+- **join**
+- **keep_data_uris**
+- **limited**
+- **limits**
+- **line**
+- **local**
+- **local_path**
+- **main**
+- **mark**
+- **markdown**
+- **markitdown**
+- **microsoft**
+- **mimetype**
+- **msg**
+- **must_include**
+- **must_not_include**
+- **not**
+- **open**
+- **packages**
+- **parametrize**
+- **passed**
+- **path**
+- **pathlib**
+- **print**
+- **pytest**
+- **python3**
+- **query**
+- **rate**
+- **raw**
+- **read**
+- **reason**
+
+### Import
+
+- **Path**
+- **base64**
+- **os**
+- **pytest**
+- **time**

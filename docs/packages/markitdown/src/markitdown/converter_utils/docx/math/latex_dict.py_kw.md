@@ -1,0 +1,114 @@
+# Keywords: latex_dict.py
+
+**File:** `packages/markitdown/src/markitdown/converter_utils/docx/math/latex_dict.py`
+**Total Keywords:** 320
+
+## Keyword Index
+
+
+### Identifier
+
+- **Adapted**
+- **Bbbsum**
+- **Big**
+- **Binary**
+- **Bottom**
+- **Greek**
+- **Italic**
+- **Latex**
+- **Latin**
+- **Math**
+- **Ordinary**
+- **Over**
+- **Relation**
+- **Symbols**
+- **Top**
+- **Under**
+- **Unicode**
+- **__future__**
+- **accents**
+- **acute**
+- **adots**
+- **alpha**
+- **annuity**
+- **arccos**
+- **arccot**
+- **arcsin**
+- **arctan**
+- **array**
+- **asteraccent**
+- **bar**
+- **begin**
+- **beta**
+- **bigcap**
+- **bigcup**
+- **bigodot**
+- **bigoplus**
+- **bigotimes**
+- **bigvee**
+- **bigwedge**
+- **blob**
+- **bot**
+- **breve**
+- **candra**
+- **cdots**
+- **check**
+- **chi**
+- **coding**
+- **com**
+- **coprod**
+- **cos**
+- **cosh**
+- **coth**
+- **csc**
+- **ddddot**
+- **dddot**
+- **ddot**
+- **ddots**
+- **deg**
+- **den**
+- **dot**
+- **downright**
+- **droang**
+- **dwml**
+- **end**
+- **epsilon**
+- **eta**
+- **frac**
+- **from**
+- **gamma**
+- **genfrac**
+- **geq**
+- **geqq**
+- **github**
+- **gneqq**
+- **grave**
+- **group**
+- **hat**
+- **https**
+- **import**
+- **infty**
+- **int**
+- **iota**
+- **kappa**
+- **lambda**
+- **latex_dict**
+- **left**
+- **leftarrow**
+- **leftharpoonaccent**
+- **leftrightarrow**
+- **leq**
+- **leqq**
+- **letters**
+- **lim**
+- **lim_**
+- **lin**
+- **lneqq**
+- **lowercase**
+- **master**
+- **matrix**
+- **max**
+
+### Import
+
+- **unicode_literals**

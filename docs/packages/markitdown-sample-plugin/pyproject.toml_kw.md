@@ -1,0 +1,123 @@
+# Keywords: pyproject.toml
+
+**File:** `packages/markitdown-sample-plugin/pyproject.toml`
+**Total Keywords:** 207
+
+## Keyword Index
+
+
+### Config Key
+
+- **Documentation**
+- **Issues**
+- **Source**
+- **authors**
+- **branch**
+- **check**
+- **classifiers**
+- **dependencies**
+- **description**
+- **dynamic**
+- **exclude_lines**
+- **keywords**
+- **license**
+- **name**
+- **omit**
+- **parallel**
+- **path**
+- **readme**
+- **requires**
+- **sample_plugin**
+- **source_pkgs**
+- **tests**
+
+### Identifier
+
+- **Adam**
+- **Beta**
+- **Development**
+- **Documentation**
+- **Fourney**
+- **Implementation**
+- **Issues**
+- **Language**
+- **MarkItDown**
+- **Programming**
+- **PyPy**
+- **Python**
+- **Source**
+- **Status**
+- **__about__**
+- **__main__**
+- **__name__**
+- **adamfo**
+- **args**
+- **authors**
+- **backend**
+- **branch**
+- **build**
+- **check**
+- **classifiers**
+- **com**
+- **cov**
+- **coverage**
+- **dependencies**
+- **description**
+- **dynamic**
+- **email**
+- **entry**
+- **envs**
+- **exclude_lines**
+- **extra**
+- **find**
+- **for**
+- **github**
+- **hatch**
+- **hatchling**
+- **https**
+- **include**
+- **install**
+- **interactive**
+- **issues**
+- **keywords**
+- **library**
+- **license**
+- **look**
+- **markitdown**
+- **markitdown_sample_plugin**
+- **microsoft**
+- **mypy**
+- **name**
+- **non**
+- **omit**
+- **only**
+- **parallel**
+- **path**
+- **paths**
+- **plugin**
+- **point**
+- **points**
+- **project**
+- **python**
+- **readme**
+- **report**
+- **requires**
+- **run**
+- **sample**
+- **sample_plugin**
+- **scripts**
+- **sdist**
+- **source_pkgs**
+- **src**
+- **striprtf**
+- **system**
+- **targets**
+- **tests**
+- **the**
+- **this**
+- **tool**
+- **true**
+- **types**
+- **urls**
+- **version**
+- **will**

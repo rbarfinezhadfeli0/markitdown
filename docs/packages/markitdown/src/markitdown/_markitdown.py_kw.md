@@ -1,0 +1,149 @@
+# Keywords: _markitdown.py
+
+**File:** `packages/markitdown/src/markitdown/_markitdown.py`
+**Total Keywords:** 2324
+
+## Keyword Index
+
+
+### Class
+
+- **ConverterRegistration**
+- **MarkItDown**
+
+### Function
+
+- **_load_plugins**
+
+### Identifier
+
+- **Add**
+- **Alias**
+- **Any**
+- **Args**
+- **Attempt**
+- **AudioConverter**
+- **Binary**
+- **BingSerpConverter**
+- **Build**
+- **Built**
+- **Call**
+- **Check**
+- **Convert**
+- **ConverterRegistration**
+- **Copy**
+- **Could**
+- **Create**
+- **CsvConverter**
+- **Data**
+- **Default**
+- **Deprecated**
+- **DeprecationWarning**
+- **Determine**
+- **Dict**
+- **Document**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **DocumentIntelligenceConverter**
+- **DocxConverter**
+- **Enable**
+- **Enhance**
+- **EpubConverter**
+- **Exception**
+- **Expected**
+- **Extend**
+- **FailedConversionAttempt**
+- **False**
+- **File**
+- **FileConversionException**
+- **Files**
+- **For**
+- **Given**
+- **HtmlConverter**
+- **ImageConverter**
+- **Intelligence**
+- **Invalid**
+- **IpynbConverter**
+- **Just**
+- **Keep**
+- **Later**
+- **Lazy**
+- **List**
+- **Load**
+- **Local**
+- **Looks**
+- **LookupError**
+- **Lower**
+- **Magika**
+- **MarkItDown**
+- **Markdown**
+- **Mock**
+- **Move**
+- **Near**
+- **Netloc**
+- **None**
+- **Normalize**
+- **NotImplementedError**
+- **Nothing**
+- **Null**
+- **Optional**
+- **OutlookMsgConverter**
+- **Path**
+- **PdfConverter**
+- **PlainTextConverter**
+- **Plugin**
+- **Plugins**
+- **PptxConverter**
+- **Priorities**
+- **Program**
+- **Read**
+- **Register**
+- **Remember**
+- **Rename**
+- **Request**
+- **Response**
+- **RssConverter**
+- **RuntimeWarning**
+- **Sanity**
+- **Session**
+- **Skip**
+- **Start**
+- **Still**
+- **StreamInfo**
+- **Supported**
+- **The**
+- **There**
+- **This**
+- **True**
+- **TypeError**
+- **Union**
+
+### Import
+
+- **Any**
+- **BinaryIO**
+- **Dict**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **List**
+- **Optional**
+- **Path**
+- **StreamInfo**
+- **Union**
+- **charset_normalizer**
+- **codecs**
+- **dataclass**
+- **entry_points**
+- **file_uri_to_path**
+- **io**
+- **magika**
+- **mimetypes**
+- **os**
+- **parse_data_uri**
+- **re**
+- **requests**
+- **shutil**
+- **sys**
+- **traceback**
+- **urlparse**
+- **warn**

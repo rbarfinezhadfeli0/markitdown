@@ -1,0 +1,136 @@
+# Keywords: __main__.py
+
+**File:** `packages/markitdown-mcp/src/markitdown_mcp/__main__.py`
+**Total Keywords:** 356
+
+## Keyword Index
+
+
+### Function
+
+- **check_plugins_enabled**
+- **create_starlette_app**
+- **main**
+
+### Identifier
+
+- **Application**
+- **ArgumentParser**
+- **AsyncIterator**
+- **Context**
+- **Convert**
+- **Deprecated**
+- **False**
+- **Host**
+- **Initialize**
+- **Main**
+- **MarkItDown**
+- **Mount**
+- **None**
+- **Port**
+- **Receive**
+- **Request**
+- **Route**
+- **Run**
+- **Scope**
+- **Send**
+- **Server**
+- **SseServerTransport**
+- **Starlette**
+- **Streamable**
+- **True**
+- **__main__**
+- **__name__**
+- **_mcp_server**
+- **_send**
+- **abc**
+- **action**
+- **add_argument**
+- **alias**
+- **and**
+- **app**
+- **applications**
+- **are**
+- **argparse**
+- **args**
+- **arguments**
+- **async**
+- **asynccontextmanager**
+- **await**
+- **bind**
+- **bool**
+- **check_plugins_enabled**
+- **collections**
+- **connect_sse**
+- **contextlib**
+- **convert_to_markdown**
+- **convert_uri**
+- **create_initialization_options**
+- **create_starlette_app**
+- **data**
+- **debug**
+- **def**
+- **default**
+- **described**
+- **description**
+- **down**
+- **else**
+- **enable_plugins**
+- **endpoint**
+- **entry**
+- **error**
+- **event_store**
+- **exit**
+- **false**
+- **fastmcp**
+- **file**
+- **finally**
+- **for**
+- **from**
+- **getenv**
+- **handle_post_message**
+- **handle_request**
+- **handle_sse**
+- **handle_streamable_http**
+- **help**
+- **host**
+- **http**
+- **https**
+- **import**
+- **int**
+- **json_response**
+- **lifespan**
+- **listen**
+- **lower**
+- **main**
+- **manager**
+- **markdown**
+- **markitdown**
+- **mcp**
+- **mcp_server**
+- **messages**
+- **not**
+- **only**
+- **parse_args**
+- **parser**
+- **point**
+
+### Import
+
+- **AsyncIterator**
+- **FastMCP**
+- **MarkItDown**
+- **Mount**
+- **Receive**
+- **Request**
+- **Route**
+- **Scope**
+- **Send**
+- **Server**
+- **SseServerTransport**
+- **Starlette**
+- **StreamableHTTPSessionManager**
+- **contextlib**
+- **os**
+- **sys**
+- **uvicorn**

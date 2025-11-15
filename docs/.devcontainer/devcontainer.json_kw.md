@@ -1,0 +1,90 @@
+# Keywords: devcontainer.json
+
+**File:** `.devcontainer/devcontainer.json`
+**Total Keywords:** 116
+
+## Keyword Index
+
+
+### Identifier
+
+- **Configure**
+- **Dockerfile**
+- **Existing**
+- **Features**
+- **For**
+- **More**
+- **Sets**
+- **Uncomment**
+- **Update**
+- **Use**
+- **add**
+- **after**
+- **aka**
+- **aren**
+- **args**
+- **available**
+- **build**
+- **cat**
+- **com**
+- **commands**
+- **config**
+- **connect**
+- **container**
+- **containers**
+- **context**
+- **created**
+- **customizations**
+- **default**
+- **details**
+- **dev**
+- **devcontainer**
+- **devcontainers**
+- **docker**
+- **dockerfile**
+- **etc**
+- **existing**
+- **extra**
+- **features**
+- **filename**
+- **folder**
+- **format**
+- **ghcr**
+- **github**
+- **hatch**
+- **https**
+- **info**
+- **inside**
+- **instead**
+- **json**
+- **level**
+- **line**
+- **list**
+- **locally**
+- **main**
+- **make**
+- **name**
+- **next**
+- **non**
+- **one**
+- **options**
+- **other**
+- **ports**
+- **properties**
+- **property**
+- **release**
+- **root**
+- **run**
+- **see**
+- **specific**
+- **src**
+- **standard**
+- **templates**
+- **than**
+- **the**
+- **tool**
+- **tree**
+- **true**
+- **user**
+- **using**
+- **you**

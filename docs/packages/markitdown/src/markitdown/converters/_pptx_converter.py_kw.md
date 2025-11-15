@@ -1,0 +1,133 @@
+# Keywords: _pptx_converter.py
+
+**File:** `packages/markitdown/src/markitdown/converters/_pptx_converter.py`
+**Total Keywords:** 686
+
+## Keyword Index
+
+
+### Class
+
+- **PptxConverter**
+
+### Identifier
+
+- **Also**
+- **Any**
+- **Caption**
+- **Catch**
+- **Category**
+- **Chart**
+- **Charts**
+- **Check**
+- **Converts**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **Exception**
+- **False**
+- **Group**
+- **Handle**
+- **HtmlConverter**
+- **ImportError**
+- **Markdown**
+- **MissingDependencyException**
+- **None**
+- **Notes**
+- **Options**
+- **Perform**
+- **Pictures**
+- **Potentially**
+- **PptxConverter**
+- **Prepare**
+- **Presentation**
+- **Preserve**
+- **Save**
+- **Shapes**
+- **Slide**
+- **StreamInfo**
+- **Supports**
+- **Tables**
+- **Text**
+- **True**
+- **Try**
+- **Unable**
+- **ValueError**
+- **Write**
+- **__init__**
+- **__name__**
+- **_base_converter**
+- **_convert_chart_to_markdown**
+- **_convert_table_to_markdown**
+- **_dependency_exc_info**
+- **_element**
+- **_exceptions**
+- **_html_converter**
+- **_is_picture**
+- **_is_table**
+- **_llm_caption**
+- **_stream_info**
+- **accepts**
+- **alt**
+- **alt_text**
+- **and**
+- **any**
+- **append**
+- **application**
+- **areas**
+- **attr**
+- **attrgetter**
+- **attrib**
+- **b64_string**
+- **b64encode**
+- **base64**
+- **blob**
+- **body**
+- **bool**
+- **but**
+- **case**
+- **categories**
+- **category**
+- **category_names**
+- **cell**
+- **cells**
+- **characters**
+- **chart**
+- **chart_title**
+- **class**
+- **client**
+- **com**
+- **content_type**
+- **conversion**
+- **convert**
+- **convert_string**
+- **converter**
+- **data**
+- **deck**
+- **decode**
+- **def**
+- **dependencies**
+- **descr**
+- **description**
+- **elif**
+- **else**
+- **embedded**
+- **encoding**
+
+### Import
+
+- **Any**
+- **BinaryIO**
+- **DocumentConverter**
+- **DocumentConverterResult**
+- **HtmlConverter**
+- **MISSING_DEPENDENCY_MESSAGE**
+- **MissingDependencyException**
+- **StreamInfo**
+- **attrgetter**
+- **base64**
+- **html**
+- **io**
+- **llm_caption**
+- **os**
+- **re**
+- **sys**

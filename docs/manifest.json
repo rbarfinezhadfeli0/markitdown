@@ -1,0 +1,1060 @@
+{
+  "repo_root": "/home/user/markitdown",
+  "generator_version": "1.0.0",
+  "generated_at": "2025-11-15T12:40:12.566954",
+  "commit_sha": "3d4fe3cdcced195c7f6ce6d266dbf508aa147e54",
+  "commit_author": "afourney",
+  "commit_email": "adamfo@microsoft.com",
+  "commit_timestamp": 1761001659,
+  "commit_message": "Upgrade mammoth to 1.11.0 (#1452)",
+  "remote_url": "http://local_proxy@127.0.0.1:16982/git/rbarfinezhadfeli0/markitdown",
+  "file_count": 104,
+  "docs_count": 281,
+  "bytes_written": 2462541,
+  "words_estimated": 93485,
+  "errors": [],
+  "checksums": {
+    ".dockerignore_docs.md": "fc60e2d3310fb5b304b5c5f02d03c17b5686c71b00531440cef7b0ebcbfa86cb",
+    ".dockerignore_kw.md": "ef3f24c2eed5e9647830db87c346a8055270a54341639ed440b86f2754e1a448",
+    "README.md_docs.md": "68581e8bb8402e9b7149f49b31129219b2326b180bc70364a890ea825bed4549",
+    "README.md_kw.md": "2363fb99d5ab68c0c0f39504ba53730b4b2bc92071abfdb896acfa9456a792d1",
+    ".gitattributes_docs.md": "1e792aca33e22a1ba1057ca087bb234a85da52f17865a0946c49b0ac9a0157c3",
+    ".gitattributes_kw.md": "636a7cd1dc15f7e03dce140be18989fdc9fef6f9a5b29a919adc6dae4a22cc5d",
+    "SECURITY.md_docs.md": "dbb6eeea4d7c53d217620b80014b1f80a27dad05c8ed4941f2c8e5139761d94e",
+    "SECURITY.md_kw.md": "52254b26f09723029bd661db2ef6589513676b8254307278514299b55fd7c6fe",
+    "repo_book_generator.py_docs.md": "96836e6985b18f65f0972db6a1faf7fd4e8c13289adf035b88975859e47a47fa",
+    "repo_book_generator.py_kw.md": "28c577f263d38529a952c71b9c0a294126ba1ea9f53638852d944a68f11562ea",
+    ".gitignore_docs.md": "32cc2254257ba49898961d6517e7bba246e80a755d128f9d911db642da93b675",
+    ".gitignore_kw.md": "35731cf405eae82fa48ee2b77d68c97c5122022336f980ac5ea4bb5fc81aeaa2",
+    "LICENSE_docs.md": "0d5b4f8f21fe7a363ead308f5eada306b3e2774569cc3a825a311522a9323209",
+    "LICENSE_kw.md": "e337bcdb57e83a295b375f6fecc7ab2675f326e5d934ef83968d510d247800fa",
+    "SUPPORT.md_docs.md": "d3e6eb0cf7f4ee72d6f88e39609fe8d0f53b9557c548826657d2c44e7152e71c",
+    "SUPPORT.md_kw.md": "4b22eaeb70f1adbbdb3ca80059cd1393e8ad2a8fcdced18de581a7dda9a857d6",
+    "Dockerfile_docs.md": "9023410e8833cac927b236d2374ec7b3516e58dbc5ac11ac916cc9960c3fc32f",
+    "Dockerfile_kw.md": "159aec8042ecd9836a389e2e12588f5d6894c00d55f2387f730ad8782dc01283",
+    ".pre-commit-config.yaml_docs.md": "b5d5807a552e6f09eb6158db984960c5f5560b424e7f9cfb99bc73d6541b281b",
+    ".pre-commit-config.yaml_kw.md": "b859ea207bd7d455177af5891cd62188fcb91fd65c4cc1ac13a178aff2d33f1b",
+    "CODE_OF_CONDUCT.md_docs.md": "3655f703551f9bcc0240eede7df1d79c1d6c24c2514ef4e382b70fa501dfdc1a",
+    "CODE_OF_CONDUCT.md_kw.md": "e5b7c65db96175eac57392350c8f2780d4ca3d936ee5330f76ceedc8b54f0676",
+    ".devcontainer/devcontainer.json_docs.md": "54b9dbbde4ebf62438dce804a300255e24926bb77f4be1b50774ac4faa564b7b",
+    ".devcontainer/devcontainer.json_kw.md": "300c1001843d7d0d29e6501300dc1090ddd88ec1c6b28d6fb5dc0cd46827fbee",
+    ".github/dependabot.yml_docs.md": "57f136ea97cabfb7404fadd66daa10c87ef9f953a44a395e1f8a48c97b5ae532",
+    ".github/dependabot.yml_kw.md": "ad704c4b16c7cb111a1a441d7a6e874c34ba66f8fc1141926c78f0697c69dded",
+    ".github/workflows/tests.yml_docs.md": "d18f7a9ba7959fa7c0869845ac282de994e7d043cc91ed9875f9508bbb4d7f26",
+    ".github/workflows/tests.yml_kw.md": "c77d705f528cd279220383c120d2c08f5ee19a290607c503d5c6a2256d80a2d1",
+    ".github/workflows/pre-commit.yml_docs.md": "7b8b82863c839a151ed99489066126e67a7d89ec33defb10a28a74b96a480e25",
+    ".github/workflows/pre-commit.yml_kw.md": "a99ab46e5834e467e2ad4e78f0d2ffff18b41f961ca84b0c378c0cd8ec3adb32",
+    "packages/markitdown-sample-plugin/README.md_docs.md": "b45ea2819972253fe25089f57c68939e2e7c5ca0164d49b324687d7144eb8526",
+    "packages/markitdown-sample-plugin/README.md_kw.md": "e3aea687d7470327f0ecb46ccc993e354c855b38f08a23d4f667510816208b35",
+    "packages/markitdown-sample-plugin/pyproject.toml_docs.md": "ed7a4a4605243b0d100b6d25cc9c6faa51f81856efb4e0c362e72829c46ace2b",
+    "packages/markitdown-sample-plugin/pyproject.toml_kw.md": "0e0b56babc12683e644a21dc98d754190f28be02e3515b4b8bdad4be0d77ea3a",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/py.typed_docs.md": "34ef498c107f34d8a3f7b1cbfdcf9e02a53e9eedfbbc789f9c73b104c6cee646",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/py.typed_kw.md": "14af0a382ebc0a5d9c3ddbb7da0cec70ed710217e783637e3a678154f573c9fe",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__init__.py_docs.md": "ec4dc632233e000d3712b8ab0748abe27ec7870b9527212e615a20bf4f17f1d5",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__init__.py_kw.md": "b23263a6898c5bb829fccbef54ae167a33e9d869ce03b14a349d7c20f365f35d",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__about__.py_docs.md": "66483d16e3fc69ab48789e3d738c73ff9009482de7e8d91ba4e04982589045b5",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__about__.py_kw.md": "ccd348987be537cfded5b78743fc4f1dee5a82190906daa25eaf34cbfab0f14b",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/_plugin.py_docs.md": "162cd04b2162100865ec3427c9db777c5a10497b664f734e3096fe7cd272c6be",
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/_plugin.py_kw.md": "e53ee600f6ca7ba0f9d5e11db84996c741dd74ed1aa233d23532fda61f50abb1",
+    "packages/markitdown-sample-plugin/tests/__init__.py_docs.md": "ed9fa4c5395700586148a1d90267bfd67ec61b90b9063ca9489364825189b168",
+    "packages/markitdown-sample-plugin/tests/__init__.py_kw.md": "d837f2ce15b1cd90cb776ed37b285e060209b29d36ed674b411a0397d0f2f9b1",
+    "packages/markitdown-sample-plugin/tests/test_sample_plugin.py_docs.md": "f05006930301789554e1e0ba443dddc63c08330dd59f62b4d13dc8ee41d834b9",
+    "packages/markitdown-sample-plugin/tests/test_sample_plugin.py_kw.md": "cf5d0f7d7ba884499a1a3e65caed5cbef89b2046735c288ae8449879b4fb88be",
+    "packages/markitdown-sample-plugin/tests/test_files/test.rtf_docs.md": "a5f688d74505aaaaf0fb71ba2eb9cade4de4db3871482c29bef6a18e6b7263e1",
+    "packages/markitdown-sample-plugin/tests/test_files/test.rtf_kw.md": "fff58dbf04aa7e4fa272e9d0715ce22ab6fa5176d347fe94e71dd038debc08f3",
+    "packages/markitdown-mcp/README.md_docs.md": "85ec70cf096a2ccf13312e250d1cb91fc4efa063a7081fc41e2c5e70c8b26ceb",
+    "packages/markitdown-mcp/README.md_kw.md": "3d019bc893638f74f292fde908c0f36d458397f5ecdb982e90c95d50e9aaede6",
+    "packages/markitdown-mcp/pyproject.toml_docs.md": "d7ff3f068b3b6d0e00f2cb7dc7c24b1f197325dd0060f91bcc07c9d38e118b26",
+    "packages/markitdown-mcp/pyproject.toml_kw.md": "42106a16cde1495d7ffb885c7dcdcdc469a54a641ebc7307001df5da373d161b",
+    "packages/markitdown-mcp/Dockerfile_docs.md": "dad73a6c49fb2b126e57b6ff1fe1dac0bbb188e7888ab95a2b720a51d3b9e76e",
+    "packages/markitdown-mcp/Dockerfile_kw.md": "9a52b0d0612441e71db056b4d838441758e9ffe88eeb1d1b12b1f7acf95b3f21",
+    "packages/markitdown-mcp/src/markitdown_mcp/py.typed_docs.md": "e89313dfca54bdc00377b47600bf8824f1dba08e5cfed93757d3cf669234770a",
+    "packages/markitdown-mcp/src/markitdown_mcp/py.typed_kw.md": "af8a174f2d26b54a2713c1c0003c8d1c75f48fb720a384c56c939bdf4e7d2b42",
+    "packages/markitdown-mcp/src/markitdown_mcp/__init__.py_docs.md": "c9a3c691632f6540d1062b7d39d093ba503893c8758e8b22ed8454e56b535f02",
+    "packages/markitdown-mcp/src/markitdown_mcp/__init__.py_kw.md": "25d3509e217af11fa023ca364475906d92de353c677674c33b856d631d95fdb4",
+    "packages/markitdown-mcp/src/markitdown_mcp/__main__.py_docs.md": "d977203445cca6f6b24c4cca66646a0765fa3d9eb18a3443db7cc0f0947bba42",
+    "packages/markitdown-mcp/src/markitdown_mcp/__main__.py_kw.md": "e1816300d2a6023de53561adc23b709340005ceaec5e028cc5a1e1750f272c2b",
+    "packages/markitdown-mcp/src/markitdown_mcp/__about__.py_docs.md": "7433814151b2beb8714771f9d882bca55eae87cf06c684232dd60f7881eff4cc",
+    "packages/markitdown-mcp/src/markitdown_mcp/__about__.py_kw.md": "10e2916b8544181a204e755c8e40c03309b79c635822ec9f206cc3e9ffb9a89e",
+    "packages/markitdown-mcp/tests/__init__.py_docs.md": "9e0b9e1fb058d72ad555fffa08209255656ea3265ef7f9b5120a020796180d92",
+    "packages/markitdown-mcp/tests/__init__.py_kw.md": "146f0c94ce62001ba22b39f760a445691e1009c9c178d0b43fb398eb7fa86703",
+    "packages/markitdown/README.md_docs.md": "cbcaa605c3116cb4e9d27e28e6931f6eaba0732c5a8052d0ef7a9edda359fbd0",
+    "packages/markitdown/README.md_kw.md": "6c446d3cbcc921ee5767ad6718e95c5f6d879db79ee94160c629c8345333431f",
+    "packages/markitdown/pyproject.toml_docs.md": "4bc252e43c81d84efa0708f8e80fb85982c40efcc4161d4b6275d0f348af11c8",
+    "packages/markitdown/pyproject.toml_kw.md": "3ac2f0709fd58dd3e11730636d6ac72793e86a63754214c7574ac516434bb984",
+    "packages/markitdown/ThirdPartyNotices.md_docs.md": "632c2631eae7301694eb9f1614284572a20805a7c7fe957b9c51663a3bee2b83",
+    "packages/markitdown/ThirdPartyNotices.md_kw.md": "b5ccf3c87b33d81d1eac0012549398f21af0a23b3c5868a5448cd9339b421fd4",
+    "packages/markitdown/src/markitdown/py.typed_docs.md": "9b5315e112b79a744bffcbfbe125e7cabe14bc531dba7eaf2bf1e2d531e83b58",
+    "packages/markitdown/src/markitdown/py.typed_kw.md": "9d9dd8c62a16afdac565652b9ffeb186fb0d7eeffedb7daeaa2945c750e7140e",
+    "packages/markitdown/src/markitdown/_base_converter.py_docs.md": "605fbace1be901b20197ce4448aaac3cfd7c0b69f618be0a1474fa70909e64f7",
+    "packages/markitdown/src/markitdown/_base_converter.py_kw.md": "6047e4437b1eb64d8fc9b3370948da4dd21b496abb6d4ca5dd3a7876920547ca",
+    "packages/markitdown/src/markitdown/__init__.py_docs.md": "fec8dd995b812471d6b38d0d0e5a7c160c6550cc8d18f5ac3cafd80a3ca0b6ea",
+    "packages/markitdown/src/markitdown/__init__.py_kw.md": "3964265dd574d25f899d9fde562577c5651faf4eb25bc9f3f0b41da309eccab7",
+    "packages/markitdown/src/markitdown/__main__.py_docs.md": "2a894e94677c838ffec3a6f37b49594437ee4dce395c655b51eb6df6f8fddab7",
+    "packages/markitdown/src/markitdown/__main__.py_kw.md": "b8a023f50358fb4ee785890595eca06525552a1e649a724754f89065e16117e4",
+    "packages/markitdown/src/markitdown/_markitdown.py_docs.md": "41588af43b740c398870ae194cae8df166041b3fdfbe4399b10c1e1e6da28189",
+    "packages/markitdown/src/markitdown/_markitdown.py_kw.md": "7e1e88795aec381bb944e261949f0e845346d458ff6e7c72b0477969302f2ec0",
+    "packages/markitdown/src/markitdown/__about__.py_docs.md": "65bc1ee3a95c073e0d3a9484c7d88460f9f910ffd3dbbed51ecf7138d9213250",
+    "packages/markitdown/src/markitdown/__about__.py_kw.md": "c32d024f7ee5be27c74fcdb50e5c3514a459984aa37882fbcf1dd778da189c69",
+    "packages/markitdown/src/markitdown/_uri_utils.py_docs.md": "87a04c756299820d23fc47f803a89f811db8fadcc5c577a1002bebc3ed68fb38",
+    "packages/markitdown/src/markitdown/_uri_utils.py_kw.md": "c4d874a7e92b32151179d86bd6d129e3c73c1101435f6942a2a542ea20840d14",
+    "packages/markitdown/src/markitdown/_stream_info.py_docs.md": "c187c9af298c9b330f0c1072d723d1431adb6fe87ce47ff3f4df6fec0811f8a9",
+    "packages/markitdown/src/markitdown/_stream_info.py_kw.md": "bebfcbd8ce4a6e88ca2be7881d64a4801652165093e8fd782c25cc4041a34d81",
+    "packages/markitdown/src/markitdown/_exceptions.py_docs.md": "2a57ece56d992cbb833c5f4aa2e10a2df6e7086a31dd86fd4e53059d35dbdfb2",
+    "packages/markitdown/src/markitdown/_exceptions.py_kw.md": "0369dfe2cf9fa6a45aeb015d8d552b0b236a961cbdbb2fc00ebee97344be8510",
+    "packages/markitdown/src/markitdown/converters/_image_converter.py_docs.md": "4b0eeb6b916d7fee32ac6140f20d40410c3e7fae64b7aeb0297c18d41149626f",
+    "packages/markitdown/src/markitdown/converters/_image_converter.py_kw.md": "55e3b01b6176bfc7ea0b16b95d819cefbecba77ceb91a782ca33a71b8e87e456",
+    "packages/markitdown/src/markitdown/converters/_youtube_converter.py_docs.md": "556068c9b26855592676212e455f695b1753c5f1794106dd74268a91405f5551",
+    "packages/markitdown/src/markitdown/converters/_youtube_converter.py_kw.md": "d21359d25dd6c780bf8a443783ecfd12e4634ea3626ea4fc8b9f2725620e9d8d",
+    "packages/markitdown/src/markitdown/converters/_llm_caption.py_docs.md": "dcdc76c14bc8888669267acfa7462e73c359a454efb171bab0c145d4319c363f",
+    "packages/markitdown/src/markitdown/converters/_llm_caption.py_kw.md": "16c98b2eba14c75f8c015e1bafc9bc6fc500a8143b3f64d76f74ac164bc1ee13",
+    "packages/markitdown/src/markitdown/converters/_pdf_converter.py_docs.md": "540c7edd797d85c94c98760c9bfbba4fb2bd2fd9c479629c63fbfa8d412406da",
+    "packages/markitdown/src/markitdown/converters/_pdf_converter.py_kw.md": "58966b481a5b28039e1d9f27b23be35ea41243b48f7fc2837d145f892649bfee",
+    "packages/markitdown/src/markitdown/converters/_pptx_converter.py_docs.md": "7a73714e1baec428dde3267ac3bf1b508c99f3d4997dbcccbcd47b782239ab26",
+    "packages/markitdown/src/markitdown/converters/_pptx_converter.py_kw.md": "78347c4202d8ec1c82c73699258042ebc3af5a68da78a9f0abea97424431e89e",
+    "packages/markitdown/src/markitdown/converters/_rss_converter.py_docs.md": "6a0861ff7b640eca282968c362ec4fe7864f63d20ab1b630af79fbf066a86500",
+    "packages/markitdown/src/markitdown/converters/_rss_converter.py_kw.md": "e51c780e5eeb012d6f3575837b2256bc7a0bd95f5c07a18f62f4e73a80a62c81",
+    "packages/markitdown/src/markitdown/converters/_ipynb_converter.py_docs.md": "674b41724fa8d9120b7dc893d965ecb97674acc99eaf27635e99609f698c35d3",
+    "packages/markitdown/src/markitdown/converters/_ipynb_converter.py_kw.md": "317175290d0f958257f46a4381580a1753a700cb198493efdd3f779df0b5ced3",
+    "packages/markitdown/src/markitdown/converters/_bing_serp_converter.py_docs.md": "740add03d2f7bfae9baa2cd321d13e422def73d001576bb7f38013d44a46d928",
+    "packages/markitdown/src/markitdown/converters/_bing_serp_converter.py_kw.md": "e6f0a9a8a4420dedde2de96dfb3329c00989bf7ee74ce9a0f045bcfa695d445f",
+    "packages/markitdown/src/markitdown/converters/__init__.py_docs.md": "534990d226fce180cc3e887b0f62f6981bdc9b4363e35fda4bdee63b151b0a6c",
+    "packages/markitdown/src/markitdown/converters/__init__.py_kw.md": "4dbc47f1a1d4186dc934e6f1db9fcfaeca995ab998974424c65d0ace0af84e90",
+    "packages/markitdown/src/markitdown/converters/_doc_intel_converter.py_docs.md": "bc133975c2cb6140887753529c24ece18816d332e33f8cf78d8d0448fe5a1d24",
+    "packages/markitdown/src/markitdown/converters/_doc_intel_converter.py_kw.md": "b417f931dc217418bad63d38e16d20f022f2f20f0f41389544afdfcf80a2be6a",
+    "packages/markitdown/src/markitdown/converters/_html_converter.py_docs.md": "87fd199c41c8b05a0c9747b69fd391980ece5b4dab97fa1d08d8332cb7a33093",
+    "packages/markitdown/src/markitdown/converters/_html_converter.py_kw.md": "722ccf92e9e58b7bf1c8c60f91b2e61dfba944a4430c890146b44577a2a92efb",
+    "packages/markitdown/src/markitdown/converters/_wikipedia_converter.py_docs.md": "aea702534d02fc5254fda6ce9af38c47d5287aa79bfbae7f7bf806ed94a1b3b1",
+    "packages/markitdown/src/markitdown/converters/_wikipedia_converter.py_kw.md": "8379b1604c6e1e186c69686409b23b9c98ca09fae31dc39824b3a639117099ac",
+    "packages/markitdown/src/markitdown/converters/_xlsx_converter.py_docs.md": "9d0671e961164be4e94d189c656183b6e2c8aaf1a10d6cf7f57bc770df6a6614",
+    "packages/markitdown/src/markitdown/converters/_xlsx_converter.py_kw.md": "476b258f42917b02aa37ac80bf5d59eb4737dc335bdc844c85767e6512976b80",
+    "packages/markitdown/src/markitdown/converters/_markdownify.py_docs.md": "563153a37d55841a5cd5fad265adf59f073f3ec9db463441a9428c85a5bc386d",
+    "packages/markitdown/src/markitdown/converters/_markdownify.py_kw.md": "e0129334ddb6e66345605de78f94be69d363cbf462332cbfbbfe0c94c78e3df7",
+    "packages/markitdown/src/markitdown/converters/_outlook_msg_converter.py_docs.md": "30cb284205da127e80418c10d2cd37cf3e426b2a43dce4e89be2fc7161addd42",
+    "packages/markitdown/src/markitdown/converters/_outlook_msg_converter.py_kw.md": "ff72741b4f5905df986bac1ad7f977bb34b1db36c51ee90392680cf6cdce6e77",
+    "packages/markitdown/src/markitdown/converters/_zip_converter.py_docs.md": "d7a21c2942bc3a1c25ba6abee99600d98602caf144905d9f5ce8fedfccb685b4",
+    "packages/markitdown/src/markitdown/converters/_zip_converter.py_kw.md": "0db7563967414628cadb7b1f5be0ec40355e2111b37795c87edbc1589f9fe552",
+    "packages/markitdown/src/markitdown/converters/_docx_converter.py_docs.md": "b5e676db0360bdb870201c2b120dfeb0539640a573238b4e0cb49a5398a7e2ff",
+    "packages/markitdown/src/markitdown/converters/_docx_converter.py_kw.md": "9630c822f71972ca99f83f70951bb868bddd31f9c866d3f46f1cf42ed24cb25e",
+    "packages/markitdown/src/markitdown/converters/_exiftool.py_docs.md": "91f67b658ad1284cb184eac8c09c6b0fd6be5e4a32898fbc7a39f3ce8aae99fe",
+    "packages/markitdown/src/markitdown/converters/_exiftool.py_kw.md": "7e1e94779e88a36aa22733534601097b31606b6252f328903388478dfb2a9d54",
+    "packages/markitdown/src/markitdown/converters/_epub_converter.py_docs.md": "d3284148b64996fcc139780085e5f4dc6eed531edd60ccbf807a8da0c768de59",
+    "packages/markitdown/src/markitdown/converters/_epub_converter.py_kw.md": "524a741fd3c679745c32ea735463cfa6dac91dc53cd2a757784ac921992cc7a4",
+    "packages/markitdown/src/markitdown/converters/_audio_converter.py_docs.md": "88abd44f6da30ed19853494730d6659830b61a699f40a81c8f05c1f22c07aa5d",
+    "packages/markitdown/src/markitdown/converters/_audio_converter.py_kw.md": "5ba2f46039852abfa94d9e530543ce1c5ff8af0fa2b8191c9caa92ba531f465f",
+    "packages/markitdown/src/markitdown/converters/_plain_text_converter.py_docs.md": "2332ae18a7825c639c171fbdbc3f41acad09fde0132b40b943d92211a7243a85",
+    "packages/markitdown/src/markitdown/converters/_plain_text_converter.py_kw.md": "279d2ed94735891f8a4bc808cf0727d154be98476dc23e2c6886a4a17040c207",
+    "packages/markitdown/src/markitdown/converters/_transcribe_audio.py_docs.md": "e4b613e0ee004d9abb4454a0079909c763c7b7465483a73d517fc2fc45eb4daa",
+    "packages/markitdown/src/markitdown/converters/_transcribe_audio.py_kw.md": "8df0cb8df5c08d5593bd712088f9b8391d06db814f3aa205c0cc51aa415c570f",
+    "packages/markitdown/src/markitdown/converters/_csv_converter.py_docs.md": "6e85fcd75ea978bc37a153012f3c328d664ddfd13aba1eaa1eadcd11f2fead79",
+    "packages/markitdown/src/markitdown/converters/_csv_converter.py_kw.md": "78b8661892b3b9ea0f428c1f35f72bda081b3c204b184fa1e0a2a92e4b35eca9",
+    "packages/markitdown/src/markitdown/converter_utils/__init__.py_docs.md": "24921556bb74c69f2f598394c638b646e6a20ca3ef5330c25bca6c32c23fd478",
+    "packages/markitdown/src/markitdown/converter_utils/__init__.py_kw.md": "46c6c2c5886dc6d39b13e7fa34cd3bf483f780f5b84c588256f2b32741460d4e",
+    "packages/markitdown/src/markitdown/converter_utils/docx/__init__.py_docs.md": "8aa3cc7961eb5b80b8d5b3848f84e97917f67e26ec79e696253e2a3e5cb64f32",
+    "packages/markitdown/src/markitdown/converter_utils/docx/__init__.py_kw.md": "85b9b2cdf5deeba6ce5842f2f804453221845cda8499aaa42eea8219ad6787a3",
+    "packages/markitdown/src/markitdown/converter_utils/docx/pre_process.py_docs.md": "572906372be6027ab3f6443ae37d7f8874b89e5e4cd1eb0b59ee0e5fb597527d",
+    "packages/markitdown/src/markitdown/converter_utils/docx/pre_process.py_kw.md": "5cbbcc5ec2c52d19fdabd552da8dc7abb60871078d7780719f8ae2e9bf36941e",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/__init__.py_docs.md": "958d0b41a1641c02b6d1f21320e1c036636d7b9dfdd0916ad82206508025204a",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/__init__.py_kw.md": "6fcee31f94fb592cdb91071341550e8046cd55e364fb3d9fcc97399dd87e8b73",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/omml.py_docs.md": "6dc375b83e6e62cbe88cdd3bf0c3c48834da894bf4ea0a61a37aff7d0d9001ce",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/omml.py_kw.md": "784a86ce2837cae289fb4ff63a4ce25e0e72306cda26d740ec2501b72dee945d",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/latex_dict.py_docs.md": "10904a27036de1b065f9eb7f3735ec4b36455bdff8356e3a8ea6bf89625352d4",
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/latex_dict.py_kw.md": "c63261446567133d5bd92ea0118c3d1605e52353248bc7a9415206bb9071fd3a",
+    "packages/markitdown/tests/__init__.py_docs.md": "03f596ed702a36eeb6b8f43639ffbefd1cf79748eb7635fd6eff3d42a1695d0b",
+    "packages/markitdown/tests/__init__.py_kw.md": "f4e85564a75ace9496774aa7e87164fef69989965fee8a2cfc785cb6fb829ce4",
+    "packages/markitdown/tests/_test_vectors.py_docs.md": "9778c27bd2e028674a5c2946a8cdc3a4c2d4775a93c8121adbea260d56a164a3",
+    "packages/markitdown/tests/_test_vectors.py_kw.md": "865329bacb7c9fa266f79a5f4647d242504e69acfb14472a5085e752e323a3ac",
+    "packages/markitdown/tests/test_module_vectors.py_docs.md": "611f7f5cb017b5a9b44074cf139b3e62f8887e8815d1c84ceb0684e153bcf4e2",
+    "packages/markitdown/tests/test_module_vectors.py_kw.md": "43c722df3397993e007a390325919a732480f846837a3212b414a68ba6c59640",
+    "packages/markitdown/tests/test_module_misc.py_docs.md": "631cdbf4e408370938ac579bd735185ae7a943b96150d823d50d809639d899fc",
+    "packages/markitdown/tests/test_module_misc.py_kw.md": "294927f3267b6edf5c2a98ecb75a14e561e65f7a1f6032e8eb2cfff455caafc1",
+    "packages/markitdown/tests/test_cli_misc.py_docs.md": "395677d4aaf64832e703089c90f9f412812031756d202b42b18e42604ff0cc03",
+    "packages/markitdown/tests/test_cli_misc.py_kw.md": "8c2206905cbce10a28c88aaca728738481fec0b11b9629a1ee674c798f3e8b81",
+    "packages/markitdown/tests/test_cli_vectors.py_docs.md": "3fba2a1caf34f764c3e180bac11e346e4ff67f43acdea4de935dd58553d4f7b8",
+    "packages/markitdown/tests/test_cli_vectors.py_kw.md": "800188754b1d410f1ff323823f1f94203f86926589a15465b7e41f38edbd2144",
+    "packages/markitdown/tests/test_docintel_html.py_docs.md": "c26a0db07a8079ece33f99c24e0611bb9bc6ae8a2736778120b9b9bd2d9db9b0",
+    "packages/markitdown/tests/test_docintel_html.py_kw.md": "167f51cfa3e778b2ff97b2d9aa97922419e04a5d7a4adf3329cc178fb34b9533",
+    "packages/markitdown/tests/test_files/test_serp.html_docs.md": "3fb44665d01f4faf632af218f39cb86124aa301051d7569f66c500362205d164",
+    "packages/markitdown/tests/test_files/test_serp.html_kw.md": "ab0ac2bb6fb2d8a377475f8e4fdc962b021ecaf967cb0d2434e9ea4ca6fee60e",
+    "packages/markitdown/tests/test_files/test_rss.xml_docs.md": "290dfd83f50c67f5305ac487b77cb40f421ced7fbd31e719e8746292cfe2af17",
+    "packages/markitdown/tests/test_files/test_rss.xml_kw.md": "b50262c5d9c431feac1487c6a586b0b31220a0a3b27457e32dbc9bb90755c73c",
+    "packages/markitdown/tests/test_files/test.jpg_docs.md": "f78bbfb0d7ea63bef90f3f9d6162830048542ed305bcd6846dde87a3f2505c18",
+    "packages/markitdown/tests/test_files/test.jpg_kw.md": "8b2c654a8a9a8a1669522ec251c39f01c2836807a8dcebabab2f145042158541",
+    "packages/markitdown/tests/test_files/test.xlsx_docs.md": "023989b6f1bb93236f6435c4bae716582c9b8f521de25af8a972933410b27874",
+    "packages/markitdown/tests/test_files/test.xlsx_kw.md": "c14bfb9918ebfb6879d88e6aec2b72f8e62d2a1e11abc14fba3dcbdb1b7dc32b",
+    "packages/markitdown/tests/test_files/test.pptx_docs.md": "9d25f0146f52faba36ca6d364e798ebebfefb295a4845c5e1b78b5112d2d9991",
+    "packages/markitdown/tests/test_files/test.pptx_kw.md": "f17fac5ba8bb994b12c59c2fb5120ad64dd7ec199227c851ad8c0cb4ae967cc9",
+    "packages/markitdown/tests/test_files/test_wikipedia.html_docs.md": "81b0b70b2e8ffbf450dbee899ace27962dca346a259ac5002d4cad7118ab0744",
+    "packages/markitdown/tests/test_files/test_wikipedia.html_kw.md": "8ef03fc0ffc0c0679527a58f3f82bf31e23c1582de5c0e8a04485044b6f288cc",
+    "packages/markitdown/tests/test_files/test.pdf_docs.md": "ad642be18b5fce39bc1fab6165df0308fa93b2b57565743bfa9ff85be49672b8",
+    "packages/markitdown/tests/test_files/test.pdf_kw.md": "597c8f38fda8ae66bda7b6c7b9f661e1f7c4bb84a9c52dbab340aebe75c315d9",
+    "packages/markitdown/tests/test_files/rlink.docx_docs.md": "771d423ec3e93646e2fb5c3eec72ad280b00c9311ca93119ff12becc44e24f97",
+    "packages/markitdown/tests/test_files/rlink.docx_kw.md": "c025459d95172512b5faa15972ae4fa963f78d47322f13e902d9958dbd40c20a",
+    "packages/markitdown/tests/test_files/test_with_comment.docx_docs.md": "0f8178b219173519ebb9dcede6a1fd7fb6fca548235fbc865bf38bd996d1e1d1",
+    "packages/markitdown/tests/test_files/test_with_comment.docx_kw.md": "1afcd31746b57800f723a1cef409eb56bd2ca455c4c720066a10bf2d987ad530",
+    "packages/markitdown/tests/test_files/equations.docx_docs.md": "6b201e29625e7ad3422ae0bd8d233f6a3af672756683335d01d456d350eec204",
+    "packages/markitdown/tests/test_files/equations.docx_kw.md": "822d12f08bad947fa4451d2f74d6311eff3ca1b1f3935710c83fadbf5a37076e",
+    "packages/markitdown/tests/test_files/test_notebook.ipynb_docs.md": "8d53e85a39a4333e307140b3dd4bf2d77b199cbb945c2d450e8f2e5192b32367",
+    "packages/markitdown/tests/test_files/test_notebook.ipynb_kw.md": "9e1ce7916ad6e06607a63d357878c12699b0a66a9ef24c35bd07a3516bf6df5f",
+    "packages/markitdown/tests/test_files/test.xls_docs.md": "c7d3e8cf75e67b9fb9f855e1ac083922dd4aa5a2c7968dea9ec32b10066cd92d",
+    "packages/markitdown/tests/test_files/test.xls_kw.md": "c8e279063c1f8adb5d1ecba608f248e933cba1f8d7437092d5d5c4c603f03f7d",
+    "packages/markitdown/tests/test_files/test.wav_docs.md": "6a7f21fe592992d46d991e5b2974dcf53ecd1b352223c091380da11116858e74",
+    "packages/markitdown/tests/test_files/test.wav_kw.md": "fff75824f44dffe3a371c4baa3a83443a4a4a7a6d00d3cd5a6d9968c18f6e204",
+    "packages/markitdown/tests/test_files/test_blog.html_docs.md": "4cd5cef9604f94d5211607dd2ad75ac532389c98bebc889ec0d1d22ee0560718",
+    "packages/markitdown/tests/test_files/test_blog.html_kw.md": "e766efd05727ef2045aae2970dd37815d4c3cd2f276657e7042aa4fa0f259e5f",
+    "packages/markitdown/tests/test_files/test.docx_docs.md": "64b0a525166a02abd4c284ee788896f751d8c58e1304b46ea6e170f52f14617a",
+    "packages/markitdown/tests/test_files/test.docx_kw.md": "1b353770035faf4284ecfea9cfa40b38ee5276a481f1ae556f284212081a4743",
+    "packages/markitdown/tests/test_files/test.json_docs.md": "068c7e6b9df4481b2ebd28b02f42bb98e04f97c2840ff4135adc94f399b1685f",
+    "packages/markitdown/tests/test_files/test.json_kw.md": "2c9e7576616233d7ce59c8187775ea808f667cbbc76ee5637d6ffdadbf3b1f55",
+    "packages/markitdown/tests/test_files/test_files.zip_docs.md": "c665dbff97327905e4d08b16e4008e71dbffb091be8087f4bcc6c6bae56f28cc",
+    "packages/markitdown/tests/test_files/test_files.zip_kw.md": "ac5381180d3c753827229d20e9c4e1816dd7a567e4417bc65dc9b70cf8941a55",
+    "packages/markitdown/tests/test_files/test.epub_docs.md": "c23e95e0a05c2df69f08d27365f569d585f73e03eae05143487e672773735e75",
+    "packages/markitdown/tests/test_files/test.epub_kw.md": "cd721ace66043415c6bcf0e26e71e245defa7d22754712b020289a69deacd1f5",
+    "packages/markitdown/tests/test_files/test.mp3_docs.md": "d798aafc9647a7b3775c61acdf737d513b3e715ef7ed81cc47c1652dc20ba95c",
+    "packages/markitdown/tests/test_files/test.mp3_kw.md": "c855fdb073f7ce3cc8424e7f12f4e8b699fba8ddc2177725b8b0db30f5df4b71",
+    "packages/markitdown/tests/test_files/test.m4a_docs.md": "4c69997bdf7c6d29347e0926fd10216304e7dc859c4262b723c81ed31e6b8008",
+    "packages/markitdown/tests/test_files/test.m4a_kw.md": "5e4d769565aefe7b9ba07eea5caf58e3aa3f52a6f3a36e8ca3ac3709bbdc6230",
+    "packages/markitdown/tests/test_files/test_mskanji.csv_docs.md": "fc4d905777b56fcb16f034a4f827f0d8869ac46ba2490235f72943f64c707502",
+    "packages/markitdown/tests/test_files/test_mskanji.csv_kw.md": "60cd2cadd780e8cae31618bb0c503844b92098a5ed8c01e4a4fc74e31574f103",
+    "packages/markitdown/tests/test_files/test_llm.jpg_docs.md": "e45de4e021955294aa28843868695111cf8cf7e82594238b99a539d1bed0d069",
+    "packages/markitdown/tests/test_files/test_llm.jpg_kw.md": "b5ba1644f95589f8614116d99be39d973fff80b02f7b42eaf00a3dcd5f24645a",
+    "packages/markitdown/tests/test_files/test_outlook_msg.msg_docs.md": "3a5a41f6186d536abdb1a518fc79dc9355158893a2ae51a129441c7d17973b24",
+    "packages/markitdown/tests/test_files/test_outlook_msg.msg_kw.md": "351fac29179d903555d10c39f160f5bfde0b963e78b1bdb437914ab4f13e9bfd",
+    "packages/markitdown/tests/test_files/random.bin_docs.md": "84ee244c924363e2b175591b3374dbc008f71f112b74428ece83ffb26270f916",
+    "packages/markitdown/tests/test_files/random.bin_kw.md": "45f29da544afa9c687d7ea69a36d93c8f60db7b77220284a11f6ab97bee4d370"
+  },
+  "file_map": {
+    ".dockerignore": {
+      "absolute_path": "/home/user/markitdown/.dockerignore",
+      "size": 13,
+      "modified": 1763210211.6199772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    "README.md": {
+      "absolute_path": "/home/user/markitdown/README.md",
+      "size": 10181,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    ".gitattributes": {
+      "absolute_path": "/home/user/markitdown/.gitattributes",
+      "size": 130,
+      "modified": 1763210211.6199772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    "SECURITY.md": {
+      "absolute_path": "/home/user/markitdown/SECURITY.md",
+      "size": 2656,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "repo_book_generator.py": {
+      "absolute_path": "/home/user/markitdown/repo_book_generator.py",
+      "size": 34717,
+      "modified": 1763210400.4072669,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    ".gitignore": {
+      "absolute_path": "/home/user/markitdown/.gitignore",
+      "size": 3185,
+      "modified": 1763210211.6209774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    "LICENSE": {
+      "absolute_path": "/home/user/markitdown/LICENSE",
+      "size": 1141,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    "SUPPORT.md": {
+      "absolute_path": "/home/user/markitdown/SUPPORT.md",
+      "size": 1244,
+      "modified": 1763210211.6229773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "Dockerfile": {
+      "absolute_path": "/home/user/markitdown/Dockerfile",
+      "size": 684,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    ".pre-commit-config.yaml": {
+      "absolute_path": "/home/user/markitdown/.pre-commit-config.yaml",
+      "size": 125,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".yaml"
+    },
+    "CODE_OF_CONDUCT.md": {
+      "absolute_path": "/home/user/markitdown/CODE_OF_CONDUCT.md",
+      "size": 444,
+      "modified": 1763210211.6219773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    ".devcontainer/devcontainer.json": {
+      "absolute_path": "/home/user/markitdown/.devcontainer/devcontainer.json",
+      "size": 1141,
+      "modified": 1763210211.6199772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".json"
+    },
+    ".github/dependabot.yml": {
+      "absolute_path": "/home/user/markitdown/.github/dependabot.yml",
+      "size": 118,
+      "modified": 1763210211.6209774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".yml"
+    },
+    ".github/workflows/tests.yml": {
+      "absolute_path": "/home/user/markitdown/.github/workflows/tests.yml",
+      "size": 382,
+      "modified": 1763210211.6209774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".yml"
+    },
+    ".github/workflows/pre-commit.yml": {
+      "absolute_path": "/home/user/markitdown/.github/workflows/pre-commit.yml",
+      "size": 438,
+      "modified": 1763210211.6209774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".yml"
+    },
+    "packages/markitdown-sample-plugin/README.md": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/README.md",
+      "size": 3434,
+      "modified": 1763210211.6259773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "packages/markitdown-sample-plugin/pyproject.toml": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/pyproject.toml",
+      "size": 1972,
+      "modified": 1763210211.6259773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".toml"
+    },
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/py.typed": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/src/markitdown_sample_plugin/py.typed",
+      "size": 0,
+      "modified": 1763210211.6269774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".typed"
+    },
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__init__.py",
+      "size": 346,
+      "modified": 1763210211.6269774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__about__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/src/markitdown_sample_plugin/__about__.py",
+      "size": 132,
+      "modified": 1763210211.6269774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-sample-plugin/src/markitdown_sample_plugin/_plugin.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/src/markitdown_sample_plugin/_plugin.py",
+      "size": 1824,
+      "modified": 1763210211.6269774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-sample-plugin/tests/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/tests/__init__.py",
+      "size": 108,
+      "modified": 1763210211.6279774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-sample-plugin/tests/test_sample_plugin.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/tests/test_sample_plugin.py",
+      "size": 1312,
+      "modified": 1763210211.6289773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-sample-plugin/tests/test_files/test.rtf": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-sample-plugin/tests/test_files/test.rtf",
+      "size": 51180,
+      "modified": 1763210211.6289773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".rtf"
+    },
+    "packages/markitdown-mcp/README.md": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/README.md",
+      "size": 3949,
+      "modified": 1763210211.6229773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "packages/markitdown-mcp/pyproject.toml": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/pyproject.toml",
+      "size": 1777,
+      "modified": 1763210211.6239774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".toml"
+    },
+    "packages/markitdown-mcp/Dockerfile": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/Dockerfile",
+      "size": 570,
+      "modified": 1763210211.6229773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ""
+    },
+    "packages/markitdown-mcp/src/markitdown_mcp/py.typed": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/src/markitdown_mcp/py.typed",
+      "size": 0,
+      "modified": 1763210211.6249774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".typed"
+    },
+    "packages/markitdown-mcp/src/markitdown_mcp/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/src/markitdown_mcp/__init__.py",
+      "size": 178,
+      "modified": 1763210211.6249774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-mcp/src/markitdown_mcp/__main__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/src/markitdown_mcp/__main__.py",
+      "size": 3803,
+      "modified": 1763210211.6249774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-mcp/src/markitdown_mcp/__about__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/src/markitdown_mcp/__about__.py",
+      "size": 132,
+      "modified": 1763210211.6239774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown-mcp/tests/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown-mcp/tests/__init__.py",
+      "size": 108,
+      "modified": 1763210211.6259773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/README.md": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/README.md",
+      "size": 1402,
+      "modified": 1763210211.6289773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "packages/markitdown/pyproject.toml": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/pyproject.toml",
+      "size": 2643,
+      "modified": 1763210211.6299772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".toml"
+    },
+    "packages/markitdown/ThirdPartyNotices.md": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/ThirdPartyNotices.md",
+      "size": 12799,
+      "modified": 1763210211.6299772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".md"
+    },
+    "packages/markitdown/src/markitdown/py.typed": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/py.typed",
+      "size": 0,
+      "modified": 1763210211.6659775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".typed"
+    },
+    "packages/markitdown/src/markitdown/_base_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/_base_converter.py",
+      "size": 4530,
+      "modified": 1763210211.6309774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/__init__.py",
+      "size": 899,
+      "modified": 1763210211.6309774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/__main__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/__main__.py",
+      "size": 6504,
+      "modified": 1763210211.6309774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/_markitdown.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/_markitdown.py",
+      "size": 30262,
+      "modified": 1763210211.6539774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/__about__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/__about__.py",
+      "size": 130,
+      "modified": 1763210211.6299772,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/_uri_utils.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/_uri_utils.py",
+      "size": 1580,
+      "modified": 1763210211.6549773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/_stream_info.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/_stream_info.py",
+      "size": 1076,
+      "modified": 1763210211.6539774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/_exceptions.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/_exceptions.py",
+      "size": 2459,
+      "modified": 1763210211.6319773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_image_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_image_converter.py",
+      "size": 4073,
+      "modified": 1763210211.6619773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_youtube_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_youtube_converter.py",
+      "size": 8565,
+      "modified": 1763210211.6649773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_llm_caption.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_llm_caption.py",
+      "size": 1445,
+      "modified": 1763210211.6619773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_pdf_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_pdf_converter.py",
+      "size": 2208,
+      "modified": 1763210211.6629775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_pptx_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_pptx_converter.py",
+      "size": 9953,
+      "modified": 1763210211.6639774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_rss_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_rss_converter.py",
+      "size": 6605,
+      "modified": 1763210211.6639774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_ipynb_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_ipynb_converter.py",
+      "size": 3384,
+      "modified": 1763210211.6619773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_bing_serp_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_bing_serp_converter.py",
+      "size": 3885,
+      "modified": 1763210211.6589773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/__init__.py",
+      "size": 1495,
+      "modified": 1763210211.6589773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_doc_intel_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_doc_intel_converter.py",
+      "size": 9437,
+      "modified": 1763210211.6599774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_html_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_html_converter.py",
+      "size": 2720,
+      "modified": 1763210211.6609774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_wikipedia_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_wikipedia_converter.py",
+      "size": 2589,
+      "modified": 1763210211.6649773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_xlsx_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_xlsx_converter.py",
+      "size": 4905,
+      "modified": 1763210211.6649773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_markdownify.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_markdownify.py",
+      "size": 4323,
+      "modified": 1763210211.6629775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_outlook_msg_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_outlook_msg_converter.py",
+      "size": 4954,
+      "modified": 1763210211.6629775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_zip_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_zip_converter.py",
+      "size": 3639,
+      "modified": 1763210211.6659775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_docx_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_docx_converter.py",
+      "size": 2521,
+      "modified": 1763210211.6599774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_exiftool.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_exiftool.py",
+      "size": 1448,
+      "modified": 1763210211.6609774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_epub_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_epub_converter.py",
+      "size": 5515,
+      "modified": 1763210211.6609774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_audio_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_audio_converter.py",
+      "size": 3047,
+      "modified": 1763210211.6589773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_plain_text_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_plain_text_converter.py",
+      "size": 1997,
+      "modified": 1763210211.6639774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_transcribe_audio.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_transcribe_audio.py",
+      "size": 1899,
+      "modified": 1763210211.6649773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converters/_csv_converter.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converters/_csv_converter.py",
+      "size": 2278,
+      "modified": 1763210211.6599774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/__init__.py",
+      "size": 0,
+      "modified": 1763210211.6549773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/docx/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/docx/__init__.py",
+      "size": 0,
+      "modified": 1763210211.6559775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/docx/pre_process.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/docx/pre_process.py",
+      "size": 6342,
+      "modified": 1763210211.6579773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/docx/math/__init__.py",
+      "size": 0,
+      "modified": 1763210211.6569774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/omml.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/docx/math/omml.py",
+      "size": 10481,
+      "modified": 1763210211.6579773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/src/markitdown/converter_utils/docx/math/latex_dict.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/src/markitdown/converter_utils/docx/math/latex_dict.py",
+      "size": 6650,
+      "modified": 1763210211.6569774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/__init__.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/__init__.py",
+      "size": 108,
+      "modified": 1763210211.6659775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/_test_vectors.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/_test_vectors.py",
+      "size": 9889,
+      "modified": 1763210211.6669774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_module_vectors.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_module_vectors.py",
+      "size": 7782,
+      "modified": 1763210211.6959774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_module_misc.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_module_misc.py",
+      "size": 18003,
+      "modified": 1763210211.6959774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_cli_misc.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_cli_misc.py",
+      "size": 1160,
+      "modified": 1763210211.6669774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_cli_vectors.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_cli_vectors.py",
+      "size": 6944,
+      "modified": 1763210211.6679773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_docintel_html.py": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_docintel_html.py",
+      "size": 940,
+      "modified": 1763210211.6679773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".py"
+    },
+    "packages/markitdown/tests/test_files/test_serp.html": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_serp.html",
+      "size": 439704,
+      "modified": 1763210211.6939774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".html"
+    },
+    "packages/markitdown/tests/test_files/test_rss.xml": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_rss.xml",
+      "size": 280581,
+      "modified": 1763210211.6909773,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".xml"
+    },
+    "packages/markitdown/tests/test_files/test.jpg": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.jpg",
+      "size": 474288,
+      "modified": 1763210211.6729774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".jpg"
+    },
+    "packages/markitdown/tests/test_files/test.xlsx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.xlsx",
+      "size": 11562,
+      "modified": 1763210211.6849775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".xlsx"
+    },
+    "packages/markitdown/tests/test_files/test.pptx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.pptx",
+      "size": 277515,
+      "modified": 1763210211.6789775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".pptx"
+    },
+    "packages/markitdown/tests/test_files/test_wikipedia.html": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_wikipedia.html",
+      "size": 394444,
+      "modified": 1763210211.6949775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".html"
+    },
+    "packages/markitdown/tests/test_files/test.pdf": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.pdf",
+      "size": 92971,
+      "modified": 1763210211.6769774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".pdf"
+    },
+    "packages/markitdown/tests/test_files/rlink.docx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/rlink.docx",
+      "size": 13708,
+      "modified": 1763210211.6689775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".docx"
+    },
+    "packages/markitdown/tests/test_files/test_with_comment.docx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_with_comment.docx",
+      "size": 12971,
+      "modified": 1763210211.6959774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".docx"
+    },
+    "packages/markitdown/tests/test_files/equations.docx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/equations.docx",
+      "size": 15235,
+      "modified": 1763210211.6679773,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".docx"
+    },
+    "packages/markitdown/tests/test_files/test_notebook.ipynb": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_notebook.ipynb",
+      "size": 1408,
+      "modified": 1763210211.6899774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".ipynb"
+    },
+    "packages/markitdown/tests/test_files/test.xls": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.xls",
+      "size": 27648,
+      "modified": 1763210211.6849775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".xls"
+    },
+    "packages/markitdown/tests/test_files/test.wav": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.wav",
+      "size": 1237070,
+      "modified": 1763210211.6839774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".wav"
+    },
+    "packages/markitdown/tests/test_files/test_blog.html": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_blog.html",
+      "size": 25965,
+      "modified": 1763210211.6859775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".html"
+    },
+    "packages/markitdown/tests/test_files/test.docx": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.docx",
+      "size": 135824,
+      "modified": 1763210211.6699774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".docx"
+    },
+    "packages/markitdown/tests/test_files/test.json": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.json",
+      "size": 229,
+      "modified": 1763210211.6739774,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".json"
+    },
+    "packages/markitdown/tests/test_files/test_files.zip": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_files.zip",
+      "size": 744377,
+      "modified": 1763210211.6879773,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".zip"
+    },
+    "packages/markitdown/tests/test_files/test.epub": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.epub",
+      "size": 2677,
+      "modified": 1763210211.6709774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".epub"
+    },
+    "packages/markitdown/tests/test_files/test.mp3": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.mp3",
+      "size": 156258,
+      "modified": 1763210211.6759775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".mp3"
+    },
+    "packages/markitdown/tests/test_files/test.m4a": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test.m4a",
+      "size": 165924,
+      "modified": 1763210211.6749773,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".m4a"
+    },
+    "packages/markitdown/tests/test_files/test_mskanji.csv": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_mskanji.csv",
+      "size": 70,
+      "modified": 1763210211.6889775,
+      "is_binary": false,
+      "is_readable": true,
+      "extension": ".csv"
+    },
+    "packages/markitdown/tests/test_files/test_llm.jpg": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_llm.jpg",
+      "size": 148594,
+      "modified": 1763210211.6889775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".jpg"
+    },
+    "packages/markitdown/tests/test_files/test_outlook_msg.msg": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/test_outlook_msg.msg",
+      "size": 13312,
+      "modified": 1763210211.6899774,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".msg"
+    },
+    "packages/markitdown/tests/test_files/random.bin": {
+      "absolute_path": "/home/user/markitdown/packages/markitdown/tests/test_files/random.bin",
+      "size": 1024,
+      "modified": 1763210211.6689775,
+      "is_binary": true,
+      "is_readable": false,
+      "extension": ".bin"
+    }
+  }
+}
